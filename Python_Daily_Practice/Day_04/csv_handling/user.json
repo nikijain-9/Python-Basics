@@ -1,0 +1,17 @@
+[
+    {
+        "name": "Nikita",
+        "age": "27",
+        "department": "Engineering"
+    },
+    {
+        "name": "Rohan",
+        "age": "30",
+        "department": "HR"
+    },
+    {
+        "name": "Anita",
+        "age": "25",
+        "department": "Finance"
+    }
+]

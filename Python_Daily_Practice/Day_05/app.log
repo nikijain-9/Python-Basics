@@ -1,0 +1,53 @@
+2025-10-20 00:22 - ERROR - division by zero
+Traceback (most recent call last):
+  File "E:\Python Daily Practice\Day_05\temp.py", line 21, in <module>
+    donuts_per_guest = donuts / guests
+                       ~~~~~~~^~~~~~~~
+ZeroDivisionError: division by zero
+2025-10-20 00:28 - ERROR - division by zero
+Traceback (most recent call last):
+  File "E:\Python Daily Practice\Day_05\logging_module.py", line 21, in <module>
+    donuts_per_guest = donuts / guests
+                       ~~~~~~~^~~~~~~~
+ZeroDivisionError: division by zero
+2025-10-20 00:33 - ERROR - division by zero
+Traceback (most recent call last):
+  File "E:\Python Daily Practice\Day_05\logging_module.py", line 21, in <module>
+    donuts_per_guest = donuts / guests
+                       ~~~~~~~^~~~~~~~
+ZeroDivisionError: division by zero
+2025-10-20 00:33 - INFO - App started
+2025-10-20 00:33 - WARNING - Low memory
+2025-10-20 00:33 - ERROR - File not found
+2025-10-20 00:35 - ERROR - division by zero
+Traceback (most recent call last):
+  File "E:\Python Daily Practice\Day_05\logging_module.py", line 21, in <module>
+    donuts_per_guest = donuts / guests
+                       ~~~~~~~^~~~~~~~
+ZeroDivisionError: division by zero
+2025-10-20 00:35 - INFO - App started
+2025-10-20 00:35 - WARNING - Low memory
+2025-10-20 00:35 - ERROR - File not found
+2025-10-20 00:35 - ERROR - division by zero
+Traceback (most recent call last):
+  File "E:\Python Daily Practice\Day_05\logging_module.py", line 21, in <module>
+    donuts_per_guest = donuts / guests
+                       ~~~~~~~^~~~~~~~
+ZeroDivisionError: division by zero
+2025-10-20 00:35 - INFO - App started
+2025-10-20 00:35 - WARNING - Low memory
+2025-10-20 00:35 - ERROR - File not found
+2025-10-20 00:35 - ERROR - division by zero
+Traceback (most recent call last):
+  File "E:\Python Daily Practice\Day_05\logging_module.py", line 21, in <module>
+    donuts_per_guest = donuts / guests
+                       ~~~~~~~^~~~~~~~
+ZeroDivisionError: division by zero
+2025-10-20 00:35 - INFO - App started
+2025-10-20 00:36 - ERROR - division by zero
+Traceback (most recent call last):
+  File "E:\Python Daily Practice\Day_05\logging_module.py", line 21, in <module>
+    donuts_per_guest = donuts / guests
+                       ~~~~~~~^~~~~~~~
+ZeroDivisionError: division by zero
+2025-10-20 00:36 - INFO - App started

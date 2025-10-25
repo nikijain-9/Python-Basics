@@ -1,0 +1,3 @@
+The sky is blue,
+The grass is green,
+Python makes me keen.
